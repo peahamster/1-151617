@@ -1,0 +1,5 @@
+A=int(input())
+B=int(input())
+L=int(input())
+N=int(input())
+print(2*N*A + (2*N-1) * B + L)

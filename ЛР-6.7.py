@@ -1,0 +1,5 @@
+a = input()
+s = len(a)
+b = a.replace("а", "").replace("А", "")
+x = s - len(b)
+print(x)
